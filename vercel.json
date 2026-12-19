@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "https://remix-ecobottle-fpt-green-quest-4944.ai.studio/:path*"
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
